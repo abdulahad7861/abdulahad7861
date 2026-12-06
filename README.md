@@ -9,7 +9,7 @@ Email Me 👉 ✉️ **officialahad7861@gmail.com** For Collaboration/Project or
 - 🤔 **I’m looking for help with:** Web Development | AI Tools | New Technologies
 - 💬 **Ask me about:** Digital Marketing, Graphic Design, Video Editing
 - 📫 **How to reach me:** officialahad7861@gmail.com
-- 😄 **Pronouns:** Imran Sir
+- 😄 **Pronouns:** Abdul Ahad💫
 - ⚡ **Fun fact:** I Love Technology and Creating Something New ⚡
 
 ## 🌐 Socials:
