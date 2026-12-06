@@ -1,16 +1,16 @@
-# 💫 Hi 👋, I'm Imran Alam
-**A passionate Cloud Engineer || DevOps Engineer || Kafka Admin from India**
+# 💫 Hi 👋, I'm Abdul Ahad
+**A DIGITAL MARKETER || WEBSITE DESIGNER || GRAPHICS DESIGNER || VIDEO EDITOR ||**
 
-Email Me 👉 ✉️ **alamimran613@live.com** For Collaboration/Project or Anything Else. 😊😊
+Email Me 👉 ✉️ **officialahad7861@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 **I’m currently working on:** Enter your project info here
-- 🌱 **I’m currently learning:** Enter your tech here
-- 👯 **I’m looking to collaborate on:** Enter your project name and info
-- 🤔 **I’m looking for help with:** Your project here
-- 💬 **Ask me about:** Collaboration, Tech Support
-- 📫 **How to reach me:** Enter your email here
+- 🔭 **I’m currently working on:** Digital Marketing | Graphic Designing | Video Editing
+- 👯 **I’m looking to collaborate on:**
+- Website Projects | Digital Marketing | Creative Projects
+- 🤔 **I’m looking for help with:** Web Development | AI Tools | New Technologies
+- 💬 **Ask me about:** Digital Marketing, Graphic Design, Video Editing
+- 📫 **How to reach me:** officialahad7861@gmail.com
 - 😄 **Pronouns:** Imran Sir
-- ⚡ **Fun fact:** I Love Tech and Tech Love Me
+- ⚡ **Fun fact:** I Love Technology and Creating Something New ⚡
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Marketer_by_ahad) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@COMPUTERBYAHAD) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Abdul Ahad) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:officialahad7861@gmail.com) 
