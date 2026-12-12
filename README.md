@@ -13,7 +13,7 @@ Email Me 👉 ✉️ **officialahad7861@gmail.com** For Collaboration/Project or
 - ⚡ **Fun fact:** I Love Technology and Creating Something New ⚡
 
 ## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Marketer_by_ahad) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@COMPUTERBYAHAD) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Abdul Ahad) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:officialahad7861@gmail.com) 
+[![Instagram](https://www.instagram.com/official_ahad_94?lqvp=MWdzbG54NW9oNjh1MQ==) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@COMPUTERBYAHAD) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Abdul Ahad) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:officialahad7861@gmail.com) 
 <!-- Snake Game Repo View -->
 
 <div align="center">
