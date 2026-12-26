@@ -18,7 +18,8 @@ Email Me 👉 ✉️ **officialahad7861@gmail.com** For Collaboration/Project or
 [![WhatsApp](https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/919311918653)
 [![YouTube](https://img.shields.io/badge/YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@COMPUTERBYAHAD)
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abdulahad7861)
-[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:officialahad7861@gmail.com)[![Blogger](https://img.shields.io/badge/BLOGGER-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://digitalworkguides.blogspot.com)
+[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:officialahad7861@gmail.com)
+[![Blogger](https://img.shields.io/badge/BLOGGER-FF5722?style=for-the-badge&logo=blogger&logoColor=white)](https://digitalworkguides.blogspot.com)
 <!-- Snake Game Repo View -->
 
 <div align="center">
